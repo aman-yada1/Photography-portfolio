@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Animals — Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="brand"><a href="index.html">Aman Yadav — Photography</a></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="mountains.html" class="nav-link">Mountains</a>
+      <a href="animals.html" class="nav-link">Animals</a>
+      <a href="shoes.html" class="nav-link">Shoes</a>
+      <a href="cities.html" class="nav-link">Cities</a>
+      <a href="portraits.html" class="nav-link">Portraits</a>
+      <a href="nature.html" class="nav-link">Nature</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h2>Animals</h2>
+      <p class="lead">Click any photo to open the lightbox. Use arrow keys or on-screen arrows to navigate.</p>
+    </section>
+
+    <section class="gallery">
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1501706362039-c6e809c81f4b?q=80&w=1400&auto=format&fit=crop" alt="Elephant" data-title="Giant Elephant" onclick="openLightbox({index:0})"><figcaption>Giant Elephant</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=1400&auto=format&fit=crop" alt="Fox" data-title="Curious Fox" onclick="openLightbox({index:1})"><figcaption>Curious Fox</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=1400&auto=format&fit=crop" alt="Bird" data-title="Red Bird" onclick="openLightbox({index:2})"><figcaption>Red Bird</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?q=80&w=1400&auto=format&fit=crop" alt="Tiger" data-title="Silent Tiger" onclick="openLightbox({index:3})"><figcaption>Silent Tiger</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1400&auto=format&fit=crop" alt="Panda" data-title="Playful Panda" onclick="openLightbox({index:4})"><figcaption>Playful Panda</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1505238680356-667803448bb6?q=80&w=1400&auto=format&fit=crop" alt="Horse" data-title="Running Horse" onclick="openLightbox({index:5})"><figcaption>Running Horse</figcaption></figure>
+    </section>
+
+    <footer class="site-footer">
+      © 2025 Aman Yadav
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button class="lb-prev" onclick="prevImage()" aria-label="Previous">&#10094;</button>
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt="">
+      <div id="lb-caption" class="lb-caption"></div>
+    </div>
+    <button class="lb-next" onclick="nextImage()" aria-label="Next">&#10095;</button>
+
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+
+<script>
+  // Images data for this page
+  window.galleryData = [{"src": "https://images.unsplash.com/photo-1501706362039-c6e809c81f4b?q=80&w=1400&auto=format&fit=crop", "alt": "Elephant", "title": "Giant Elephant"}, {"src": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=1400&auto=format&fit=crop", "alt": "Fox", "title": "Curious Fox"}, {"src": "https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=1400&auto=format&fit=crop", "alt": "Bird", "title": "Red Bird"}, {"src": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?q=80&w=1400&auto=format&fit=crop", "alt": "Tiger", "title": "Silent Tiger"}, {"src": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1400&auto=format&fit=crop", "alt": "Panda", "title": "Playful Panda"}, {"src": "https://images.unsplash.com/photo-1505238680356-667803448bb6?q=80&w=1400&auto=format&fit=crop", "alt": "Horse", "title": "Running Horse"}];
+</script>
+<script src="script.js"></script>
+</body>
+</html>

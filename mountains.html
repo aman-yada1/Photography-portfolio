@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mountains — Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="brand"><a href="index.html">Aman Yadav — Photography</a></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="mountains.html" class="nav-link">Mountains</a>
+      <a href="animals.html" class="nav-link">Animals</a>
+      <a href="shoes.html" class="nav-link">Shoes</a>
+      <a href="cities.html" class="nav-link">Cities</a>
+      <a href="portraits.html" class="nav-link">Portraits</a>
+      <a href="nature.html" class="nav-link">Nature</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h2>Mountains</h2>
+      <p class="lead">Click any photo to open the lightbox. Use arrow keys or on-screen arrows to navigate.</p>
+    </section>
+
+    <section class="gallery">
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=1400&auto=format&fit=crop" alt="Mountain Sunrise" data-title="Mountain Sunrise" onclick="openLightbox({index:0})"><figcaption>Mountain Sunrise</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1400&auto=format&fit=crop" alt="Misty Peaks" data-title="Misty Peaks" onclick="openLightbox({index:1})"><figcaption>Misty Peaks</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400&auto=format&fit=crop" alt="Snow Ridge" data-title="Snow Ridge" onclick="openLightbox({index:2})"><figcaption>Snow Ridge</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=1400&auto=format&fit=crop" alt="Alpine Lake" data-title="Alpine Lake" onclick="openLightbox({index:3})"><figcaption>Alpine Lake</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400&auto=format&fit=crop" alt="High Summit" data-title="High Summit" onclick="openLightbox({index:4})"><figcaption>High Summit</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1400&auto=format&fit=crop" alt="Rocky Range" data-title="Rocky Range" onclick="openLightbox({index:5})"><figcaption>Rocky Range</figcaption></figure>
+    </section>
+
+    <footer class="site-footer">
+      © 2025 Aman Yadav
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button class="lb-prev" onclick="prevImage()" aria-label="Previous">&#10094;</button>
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt="">
+      <div id="lb-caption" class="lb-caption"></div>
+    </div>
+    <button class="lb-next" onclick="nextImage()" aria-label="Next">&#10095;</button>
+
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+
+<script>
+  // Images data for this page
+  window.galleryData = [{"src": "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=1400&auto=format&fit=crop", "alt": "Mountain Sunrise", "title": "Mountain Sunrise"}, {"src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1400&auto=format&fit=crop", "alt": "Misty Peaks", "title": "Misty Peaks"}, {"src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400&auto=format&fit=crop", "alt": "Snow Ridge", "title": "Snow Ridge"}, {"src": "https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=1400&auto=format&fit=crop", "alt": "Alpine Lake", "title": "Alpine Lake"}, {"src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400&auto=format&fit=crop", "alt": "High Summit", "title": "High Summit"}, {"src": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1400&auto=format&fit=crop", "alt": "Rocky Range", "title": "Rocky Range"}];
+</script>
+<script src="script.js"></script>
+</body>
+</html>

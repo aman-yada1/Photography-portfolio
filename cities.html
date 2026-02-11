@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cities — Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="brand"><a href="index.html">Aman Yadav — Photography</a></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="mountains.html" class="nav-link">Mountains</a>
+      <a href="animals.html" class="nav-link">Animals</a>
+      <a href="shoes.html" class="nav-link">Shoes</a>
+      <a href="cities.html" class="nav-link">Cities</a>
+      <a href="portraits.html" class="nav-link">Portraits</a>
+      <a href="nature.html" class="nav-link">Nature</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h2>Cities</h2>
+      <p class="lead">Click any photo to open the lightbox. Use arrow keys or on-screen arrows to navigate.</p>
+    </section>
+
+    <section class="gallery">
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1400&auto=format&fit=crop" alt="City Night" data-title="City Night" onclick="openLightbox({index:0})"><figcaption>City Night</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1473625247510-8ceb1760943f?q=80&w=1400&auto=format&fit=crop" alt="Skyscrapers" data-title="Skyscrapers" onclick="openLightbox({index:1})"><figcaption>Skyscrapers</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1509228627159-645c8f2f9a0f?q=80&w=1400&auto=format&fit=crop" alt="Street Life" data-title="Street Life" onclick="openLightbox({index:2})"><figcaption>Street Life</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=1400&auto=format&fit=crop" alt="Bridge" data-title="Urban Bridge" onclick="openLightbox({index:3})"><figcaption>Urban Bridge</figcaption></figure>
+    </section>
+
+    <footer class="site-footer">
+      © 2025 Aman Yadav
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button class="lb-prev" onclick="prevImage()" aria-label="Previous">&#10094;</button>
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt="">
+      <div id="lb-caption" class="lb-caption"></div>
+    </div>
+    <button class="lb-next" onclick="nextImage()" aria-label="Next">&#10095;</button>
+
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+
+<script>
+  // Images data for this page
+  window.galleryData = [{"src": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1400&auto=format&fit=crop", "alt": "City Night", "title": "City Night"}, {"src": "https://images.unsplash.com/photo-1473625247510-8ceb1760943f?q=80&w=1400&auto=format&fit=crop", "alt": "Skyscrapers", "title": "Skyscrapers"}, {"src": "https://images.unsplash.com/photo-1509228627159-645c8f2f9a0f?q=80&w=1400&auto=format&fit=crop", "alt": "Street Life", "title": "Street Life"}, {"src": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=1400&auto=format&fit=crop", "alt": "Bridge", "title": "Urban Bridge"}];
+</script>
+<script src="script.js"></script>
+</body>
+</html>

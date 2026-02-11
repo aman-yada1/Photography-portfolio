@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portraits — Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="brand"><a href="index.html">Aman Yadav — Photography</a></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="mountains.html" class="nav-link">Mountains</a>
+      <a href="animals.html" class="nav-link">Animals</a>
+      <a href="shoes.html" class="nav-link">Shoes</a>
+      <a href="cities.html" class="nav-link">Cities</a>
+      <a href="portraits.html" class="nav-link">Portraits</a>
+      <a href="nature.html" class="nav-link">Nature</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h2>Portraits</h2>
+      <p class="lead">Click any photo to open the lightbox. Use arrow keys or on-screen arrows to navigate.</p>
+    </section>
+
+    <section class="gallery">
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1400&auto=format&fit=crop" alt="Portrait Woman" data-title="Portrait - Woman" onclick="openLightbox({index:0})"><figcaption>Portrait - Woman</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1400&auto=format&fit=crop" alt="Portrait Man" data-title="Portrait - Man" onclick="openLightbox({index:1})"><figcaption>Portrait - Man</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1545996124-1f7c28b3f66e?q=80&w=1400&auto=format&fit=crop" alt="Profile" data-title="Profile Shot" onclick="openLightbox({index:2})"><figcaption>Profile Shot</figcaption></figure>
+      <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1400&auto=format&fit=crop" alt="Smile" data-title="Warm Smile" onclick="openLightbox({index:3})"><figcaption>Warm Smile</figcaption></figure>
+    </section>
+
+    <footer class="site-footer">
+      © 2025 Aman Yadav
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button class="lb-prev" onclick="prevImage()" aria-label="Previous">&#10094;</button>
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt="">
+      <div id="lb-caption" class="lb-caption"></div>
+    </div>
+    <button class="lb-next" onclick="nextImage()" aria-label="Next">&#10095;</button>
+
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+
+<script>
+  // Images data for this page
+  window.galleryData = [{"src": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1400&auto=format&fit=crop", "alt": "Portrait Woman", "title": "Portrait - Woman"}, {"src": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1400&auto=format&fit=crop", "alt": "Portrait Man", "title": "Portrait - Man"}, {"src": "https://images.unsplash.com/photo-1545996124-1f7c28b3f66e?q=80&w=1400&auto=format&fit=crop", "alt": "Profile", "title": "Profile Shot"}, {"src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1400&auto=format&fit=crop", "alt": "Smile", "title": "Warm Smile"}];
+</script>
+<script src="script.js"></script>
+</body>
+</html>
